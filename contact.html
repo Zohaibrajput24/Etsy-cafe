@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Etsy Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Etsy <span>Café</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1400&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="label" style="color:var(--accent)">We'd Love to Hear From You</p>
+      <h1>Get in Touch</h1>
+      <p>Questions, feedback, or just want to say hello? We're here.</p>
+    </div>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div class="contact-form-wrap reveal-left">
+          <p class="label">Send a Message</p>
+          <h2>We'll Get Back<br /><em>to You Soon</em></h2>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="Jane" required />
+                <span class="error-msg">Please enter your first name.</span>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Doe" required />
+                <span class="error-msg">Please enter your last name.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+              <span class="error-msg">Please enter a valid email.</span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a topic…</option>
+                <option value="general">General Enquiry</option>
+                <option value="reservation">Reservation</option>
+                <option value="feedback">Feedback</option>
+                <option value="catering">Catering / Events</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="error-msg">Please select a subject.</span>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here…" required></textarea>
+              <span class="error-msg">Please write a message.</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <div class="form-success" id="formSuccess">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <p>Thank you! Your message has been sent. We'll reply within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info reveal-right">
+          <p class="label">Find Us</p>
+          <h2>Visit the <em>Café</em></h2>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div>
+                <h5>Our Location</h5>
+                <p>42 Hazelwood Lane, Riverside District</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div>
+                <h5>Phone</h5>
+                <p>+1 (555) 012-3456</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div>
+                <h5>Email</h5>
+                <p>hello@etsycafe.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div>
+                <h5>Opening Hours</h5>
+                <p>Mon–Fri: 7 AM – 9 PM<br />Sat: 8 AM – 10 PM<br />Sun: 9 AM – 8 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <span>📍</span>
+              <p>42 Hazelwood Lane<br />Riverside District</p>
+            </div>
+          </div>
+
+          <div class="social-block">
+            <h5>Follow Us</h5>
+            <div class="social-links large">
+              <a href="#" aria-label="Instagram" class="social-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook" class="social-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter" class="social-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section section bg-cream">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Quick Answers</p>
+        <h2>Frequently Asked</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">Do you accept reservations? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes! We welcome reservations for groups of 4 or more. For smaller groups, walk-ins are always welcome. Contact us to book your table.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you offer catering services? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Absolutely. We offer catering for corporate events, private parties, and special occasions. Get in touch with details about your event and we'll create a custom package for you.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is there Wi-Fi available? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes, we offer complimentary high-speed Wi-Fi for all guests. Just ask a team member for the password.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you accommodate dietary restrictions? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We have a range of vegetarian, vegan, and gluten-free options. Please let our team know of any allergies and we will do our very best to accommodate you.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I buy your coffee beans? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes! Our signature house blends are available to purchase in-store as whole beans or ground to your specification. Ask at the counter.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Etsy <span>Café</span></a>
+        <p>A cozy place to enjoy great coffee and good food.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h5>Opening Hours</h5>
+        <ul>
+          <li><span>Mon – Fri</span><span>7:00 AM – 9:00 PM</span></li>
+          <li><span>Saturday</span><span>8:00 AM – 10:00 PM</span></li>
+          <li><span>Sunday</span><span>9:00 AM – 8:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Etsy Café. All rights reserved. Crafted with ♥</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

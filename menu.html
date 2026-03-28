@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Etsy Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Etsy <span>Café</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1400&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="label" style="color:var(--accent)">Freshly Made Daily</p>
+      <h1>Our Menu</h1>
+      <p>From sunrise to sunset — something delicious for every mood.</p>
+    </div>
+  </header>
+
+  <!-- MENU TABS -->
+  <section class="menu-section section">
+    <div class="container">
+      <div class="menu-tabs" id="menuTabs">
+        <button class="tab-btn active" data-tab="breakfast">Breakfast</button>
+        <button class="tab-btn" data-tab="lunch">Lunch</button>
+        <button class="tab-btn" data-tab="drinks">Drinks</button>
+        <button class="tab-btn" data-tab="desserts">Desserts</button>
+      </div>
+
+      <!-- BREAKFAST -->
+      <div class="tab-panel active" id="breakfast">
+        <div class="menu-grid">
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1484723091739-30990396ce61?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Avocado Toast</h3>
+                <span class="price">$9.50</span>
+              </div>
+              <p>Sourdough, smashed avocado, poached egg, chilli flakes, micro herbs.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Fluffy Pancakes</h3>
+                <span class="price">$11.00</span>
+              </div>
+              <p>Buttermilk stack with maple syrup, fresh berries, and whipped cream.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1525351484163-7529414344d8?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Full English</h3>
+                <span class="price">$14.00</span>
+              </div>
+              <p>Eggs, back bacon, sausages, grilled tomato, baked beans, toast.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Granola Bowl</h3>
+                <span class="price">$8.50</span>
+              </div>
+              <p>House granola with Greek yogurt, seasonal fruits, and honey drizzle.</p>
+              <span class="badge">Vegan</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Eggs Benedict</h3>
+                <span class="price">$13.00</span>
+              </div>
+              <p>Toasted English muffin, smoked ham, poached eggs, hollandaise sauce.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1491756088030-e9c40afe78d1?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>French Toast</h3>
+                <span class="price">$10.00</span>
+              </div>
+              <p>Brioche, cinnamon custard, powdered sugar, strawberry compote.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LUNCH -->
+      <div class="tab-panel" id="lunch">
+        <div class="menu-grid">
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1528736235302-52922df5c122?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Grilled Ciabatta</h3>
+                <span class="price">$12.00</span>
+              </div>
+              <p>Smoked turkey, brie, caramelised onion chutney, rocket leaves.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Garden Salad</h3>
+                <span class="price">$10.50</span>
+              </div>
+              <p>Mixed greens, roasted beetroot, goat cheese, candied walnut, balsamic.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Pasta Primavera</h3>
+                <span class="price">$13.50</span>
+              </div>
+              <p>Penne with seasonal vegetables, cherry tomatoes, pesto, Parmesan.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Café Burger</h3>
+                <span class="price">$15.00</span>
+              </div>
+              <p>Beef patty, aged cheddar, lettuce, tomato, house sauce, brioche bun.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Tomato Soup</h3>
+                <span class="price">$8.00</span>
+              </div>
+              <p>Roasted tomato and basil bisque with crusty artisan bread on the side.</p>
+              <span class="badge">Vegan</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Tuna Melt</h3>
+                <span class="price">$11.50</span>
+              </div>
+              <p>Chunky tuna, melted cheddar, capers on toasted sourdough. Classic.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="tab-panel" id="drinks">
+        <div class="menu-grid">
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1541167760496-1628856ab772?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Signature Latte</h3>
+                <span class="price">$5.50</span>
+              </div>
+              <p>Double espresso, steamed milk, house caramel drizzle. Our best-seller.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Cold Brew</h3>
+                <span class="price">$6.00</span>
+              </div>
+              <p>18-hour cold steep, served over ice. Bold, smooth, refreshing.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Matcha Latte</h3>
+                <span class="price">$6.00</span>
+              </div>
+              <p>Ceremonial grade matcha, oat milk, hint of vanilla. Soothing and earthy.</p>
+              <span class="badge">Vegan</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Fresh Smoothie</h3>
+                <span class="price">$7.00</span>
+              </div>
+              <p>Seasonal fruits, banana, almond milk, chia seeds. Blended to order.</p>
+              <span class="badge">Vegan</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Flat White</h3>
+                <span class="price">$4.50</span>
+              </div>
+              <p>Ristretto shots with velvety micro-foam. The purist's coffee order.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Chai Spice</h3>
+                <span class="price">$5.50</span>
+              </div>
+              <p>House-blended masala chai, steamed milk, cinnamon dust on top.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="tab-panel" id="desserts">
+        <div class="menu-grid">
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Walnut Brownie</h3>
+                <span class="price">$4.50</span>
+              </div>
+              <p>Dense dark chocolate, toasted walnuts. Gooey centre, crackly top.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Lemon Tart</h3>
+                <span class="price">$5.50</span>
+              </div>
+              <p>Buttery pastry shell, sharp lemon curd, Italian meringue. Baked fresh.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Cheesecake Slice</h3>
+                <span class="price">$6.50</span>
+              </div>
+              <p>New York-style, biscuit base, strawberry coulis, fresh cream.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Croissant</h3>
+                <span class="price">$3.50</span>
+              </div>
+              <p>Laminated, buttery, perfectly flaky. Plain or filled with almond cream.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1548365328-8c6db3220e4c?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Cinnamon Roll</h3>
+                <span class="price">$4.00</span>
+              </div>
+              <p>Soft-baked, swirled cinnamon and brown sugar, vanilla cream cheese glaze.</p>
+              <span class="badge">Vegetarian</span>
+            </div>
+          </div>
+          <div class="menu-item reveal-card">
+            <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&q=80')"></div>
+            <div class="menu-info">
+              <div class="menu-top">
+                <h3>Açaí Bowl</h3>
+                <span class="price">$9.00</span>
+              </div>
+              <p>Blended açaí, topped with granola, banana, blueberries, coconut flakes.</p>
+              <span class="badge">Vegan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ALLERGEN NOTE -->
+  <div class="allergen-note">
+    <div class="container">
+      <p>🌿 Please inform a team member of any dietary requirements or allergies before ordering. We are happy to accommodate.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Etsy <span>Café</span></a>
+        <p>A cozy place to enjoy great coffee and good food.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h5>Opening Hours</h5>
+        <ul>
+          <li><span>Mon – Fri</span><span>7:00 AM – 9:00 PM</span></li>
+          <li><span>Saturday</span><span>8:00 AM – 10:00 PM</span></li>
+          <li><span>Sunday</span><span>9:00 AM – 8:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Etsy Café. All rights reserved. Crafted with ♥</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

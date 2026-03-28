@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Etsy Café — A Place to Savor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Etsy <span>Café</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Welcome to</p>
+      <h1 class="hero-title reveal">Etsy Café</h1>
+      <p class="hero-sub reveal">Where every cup tells a story and every bite feels like home.</p>
+      <div class="hero-btns reveal">
+        <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+        <a href="about.html" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </header>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Fresh Brewed Coffee</span><span class="dot">◆</span>
+      <span>Artisan Pastries</span><span class="dot">◆</span>
+      <span>Seasonal Specials</span><span class="dot">◆</span>
+      <span>Warm Atmosphere</span><span class="dot">◆</span>
+      <span>Homemade Recipes</span><span class="dot">◆</span>
+      <span>Fresh Brewed Coffee</span><span class="dot">◆</span>
+      <span>Artisan Pastries</span><span class="dot">◆</span>
+      <span>Seasonal Specials</span><span class="dot">◆</span>
+      <span>Warm Atmosphere</span><span class="dot">◆</span>
+      <span>Homemade Recipes</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- INTRO SECTION -->
+  <section class="intro section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-img-wrap">
+          <div class="intro-img" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80')"></div>
+          <div class="intro-badge">Est. 2018</div>
+        </div>
+        <div class="intro-text">
+          <p class="label">A Little About Us</p>
+          <h2>More Than Just<br /><em>a Cup of Coffee</em></h2>
+          <p>Etsy Café is a cozy corner where quality meets comfort. We believe great coffee is best enjoyed slowly, in good company, with food that nourishes both body and soul.</p>
+          <a href="about.html" class="btn btn-primary">Discover Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR ITEMS -->
+  <section class="popular section bg-cream">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Fan Favourites</p>
+        <h2>Popular Picks</h2>
+        <p class="section-sub">Lovingly crafted items our guests can't stop coming back for.</p>
+      </div>
+      <div class="cards-grid">
+
+        <div class="card reveal-card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&q=80')"></div>
+          <div class="card-body">
+            <span class="card-tag">Drinks</span>
+            <h3>Signature Latte</h3>
+            <p>Smooth espresso layered with silky steamed milk and our house caramel drizzle.</p>
+            <a href="menu.html" class="card-link">View Menu →</a>
+          </div>
+        </div>
+
+        <div class="card reveal-card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1484723091739-30990396ce61?w=600&q=80')"></div>
+          <div class="card-body">
+            <span class="card-tag">Breakfast</span>
+            <h3>Avocado Toast</h3>
+            <p>Rustic sourdough topped with smashed avocado, cherry tomatoes, and a poached egg.</p>
+            <a href="menu.html" class="card-link">View Menu →</a>
+          </div>
+        </div>
+
+        <div class="card reveal-card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&q=80')"></div>
+          <div class="card-body">
+            <span class="card-tag">Desserts</span>
+            <h3>Walnut Brownie</h3>
+            <p>Fudgy dark chocolate brownie with crunchy walnuts — warm from the oven.</p>
+            <a href="menu.html" class="card-link">View Menu →</a>
+          </div>
+        </div>
+
+        <div class="card reveal-card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80')"></div>
+          <div class="card-body">
+            <span class="card-tag">Drinks</span>
+            <h3>Cold Brew</h3>
+            <p>Slow-steeped for 18 hours, served over ice for a bold yet ultra-smooth sip.</p>
+            <a href="menu.html" class="card-link">View Menu →</a>
+          </div>
+        </div>
+
+        <div class="card reveal-card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80')"></div>
+          <div class="card-body">
+            <span class="card-tag">Breakfast</span>
+            <h3>Pancake Stack</h3>
+            <p>Fluffy buttermilk pancakes drizzled with maple syrup and fresh berries.</p>
+            <a href="menu.html" class="card-link">View Menu →</a>
+          </div>
+        </div>
+
+        <div class="card reveal-card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1528736235302-52922df5c122?w=600&q=80')"></div>
+          <div class="card-body">
+            <span class="card-tag">Lunch</span>
+            <h3>Grilled Sandwich</h3>
+            <p>Pressed ciabatta with smoked turkey, brie, and caramelised onion chutney.</p>
+            <a href="menu.html" class="card-link">View Menu →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE STRIP -->
+  <section class="experience section">
+    <div class="container">
+      <div class="exp-grid">
+        <div class="exp-item">
+          <div class="exp-icon">☕</div>
+          <h4>Premium Beans</h4>
+          <p>Single-origin beans sourced from sustainable farms worldwide.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-icon">🌿</div>
+          <h4>Fresh Ingredients</h4>
+          <p>Local, seasonal produce delivered to our kitchen every morning.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-icon">🍰</div>
+          <h4>Baked In-House</h4>
+          <p>All pastries and cakes made fresh by our team daily.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-icon">💚</div>
+          <h4>Eco Friendly</h4>
+          <p>Compostable packaging and zero-waste commitment in every order.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-inner">
+      <h2>Ready to Experience Etsy Café?</h2>
+      <p>Browse our full menu and plan your next visit.</p>
+      <a href="menu.html" class="btn btn-light">See Full Menu</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Etsy <span>Café</span></a>
+        <p>A cozy place to enjoy great coffee and good food.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h5>Opening Hours</h5>
+        <ul>
+          <li><span>Mon – Fri</span><span>7:00 AM – 9:00 PM</span></li>
+          <li><span>Saturday</span><span>8:00 AM – 10:00 PM</span></li>
+          <li><span>Sunday</span><span>9:00 AM – 8:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Etsy Café. All rights reserved. Crafted with ♥</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
